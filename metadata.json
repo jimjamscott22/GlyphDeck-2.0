@@ -1,0 +1,6 @@
+{
+  "name": "GlyphDeck",
+  "description": "Cross-platform Unicode, CSS, multi-language escape, Gitmoji, and accessibility quick-access workbench for developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
