@@ -207,9 +207,15 @@ export default function App() {
             setActiveSection('workbench');
             setMobileNavOpen(false);
           }}
-          className="text-base font-bold tracking-tight text-white whitespace-nowrap focus-visible:outline-2 focus-visible:outline-sky-400 rounded"
+          className="inline-flex items-center gap-2.5 text-base font-bold tracking-tight text-white whitespace-nowrap focus-visible:outline-2 focus-visible:outline-sky-400 rounded"
         >
-          GlyphDeck
+          <img
+            src="/favicon.svg"
+            alt=""
+            aria-hidden="true"
+            className="w-6 h-6 shrink-0"
+          />
+          <span>GlyphDeck</span>
         </button>
         <button
           type="button"
